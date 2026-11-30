@@ -1,0 +1,18 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Composer dependencies
+/vendor/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & runtime artifacts
+*.log
+/storage/logs/*
+.phpunit.result.cache

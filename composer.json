@@ -1,0 +1,28 @@
+{
+    "name": "unellez/portal-rest-api",
+    "description": "Decoupled REST API for UNELLEZ General Portal and Institutional Dependencies built with pure PHP 8.5, PostgreSQL, Clean Architecture, and Libsodium E2EE.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.5",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*",
+        "ext-pgsql": "*",
+        "ext-sodium": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "generate-keys": "php bin/generate-keys.php"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
