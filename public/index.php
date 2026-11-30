@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-use App\Interfaces\Http\Request;
-use App\Interfaces\Http\Router;
-use App\Interfaces\Presenters\JsonPresenter;
+use App\Shared\Interfaces\Http\Request;
+use App\Shared\Interfaces\Http\Router;
+use App\Shared\Interfaces\Presenters\JsonPresenter;
 
 try {
     /** @var array{router: Router, presenter: JsonPresenter, debug: bool} $container */
